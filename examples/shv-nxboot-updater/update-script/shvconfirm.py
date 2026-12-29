@@ -21,8 +21,8 @@
 import asyncio
 from enum import Enum
 
-from shv.rpcurl import RpcUrl
 from shv.rpcapi.valueclient import SHVValueClient
+from shv.rpcurl import RpcUrl
 
 
 class ConfirmStep(Enum):

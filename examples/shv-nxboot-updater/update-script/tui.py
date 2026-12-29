@@ -123,7 +123,7 @@ async def do_flash(
                 if progress is not None and task_id is not None:
                     progress.stop()
                     progress.remove_task(task_id)
-                rich.print("[green]Flashing operation succesful![/green]")
+                rich.print("[green]Flashing operation successful![/green]")
                 break
             case FlashStep.END_ERROR:
                 if progress is not None:
@@ -144,7 +144,7 @@ async def do_confirm(url: str, path_to_root: str, method_call_timeout: float):
             case ConfirmStep.INFO:
                 rich.print(f"[cyan]INFO:[/cyan] {str(val[1])}")
             case ConfirmStep.END_OK:
-                rich.print("[green]Confirm operation succesful![/green]")
+                rich.print("[green]Confirm operation successful![/green]")
                 break
             case ConfirmStep.END_ERROR:
                 rich.print(f"[red]ERROR:[/red] {str(val[1])}")
